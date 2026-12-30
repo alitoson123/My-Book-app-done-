@@ -1,16 +1,43 @@
-# my_book_app_revission
+# My Book App
 
-A new Flutter project.
+A Flutter app for finding books through the Google Books API, with working search.
 
-## Getting Started
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white) ![Bloc](https://img.shields.io/badge/State-Bloc%2FCubit-5A45FF)
 
-This project is a starting point for a Flutter application.
+I built this as a second pass at the same idea as [my_books_app](https://github.com/alitoson123/my_books_app), to practise the MVVM structure from scratch and add search.
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Featured and newest books on the home screen
+- Search by any keyword
+- A details page with book information and a preview link
+- Animated splash screen
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project structure
+
+```text
+lib/
+├── core/        API helper, failures, constants
+└── features/    home, search, newest_book_more_details, splash
+```
+
+Repositories return `Either<Failure, List<BookModel>>`, and separate Cubits handle featured books, newest books and search.
+
+## Tech stack
+
+Flutter · Bloc/Cubit · Dio · dartz · equatable · url_launcher · animated_text_kit
+
+## Getting started
+
+You need the Flutter SDK (Dart 3.6.2 or newer) and an Android or iOS device or emulator.
+
+```bash
+git clone https://github.com/alitoson123/My-Book-app-done-.git
+cd My-Book-app-done-
+flutter pub get
+flutter run
+```
+
+## Author
+
+**Ali Toson**, Flutter developer · [Portfolio](https://ali-toson.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ali-toson/) · [GitHub](https://github.com/alitoson123)
